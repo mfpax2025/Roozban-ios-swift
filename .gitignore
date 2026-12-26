@@ -1,0 +1,18 @@
+# Build output
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+App/Info.plist
+
+# Signing material and bundles — never committed
+docs/ios/sign/
+*.p12
+*.mobileprovision
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

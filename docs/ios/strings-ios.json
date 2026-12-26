@@ -1,0 +1,4 @@
+{
+  "_comment": "iOS-only strings (fa + en), merged into Localizable.xcstrings by `swift run roozban-tools strings`. Keys must not collide with Android keys.",
+  "strings": {}
+}

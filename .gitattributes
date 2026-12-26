@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.ttf binary
+*.wav binary
+*.m4a binary
+*.mp3 binary
+*.zip binary
+*.p12 binary
+*.mobileprovision binary
