@@ -1,0 +1,37 @@
+name: Roozban
+options:
+  bundleIdPrefix: com.partertebat
+  deploymentTarget: { iOS: "26.0" }
+  developmentLanguage: fa
+packages:
+  RoozbanKit: { path: Packages/RoozbanKit }
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "10000"     # major*10000 + minor*100 + patch
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  Roozban:
+    type: application
+    platform: iOS
+    sources: [App/Sources, App/Resources]
+    dependencies:
+      - package: RoozbanKit
+        products: [RoozbanCore, RoozbanData, RoozbanFeatures]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.partertebat.dayguardian.dev   # debug identity
+        INFOPLIST_KEY_CFBundleDisplayName: روزبان
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Automatic
+        # DEVELOPMENT_TEAM is never committed — set it in Xcode on the Mac.
+    info:
+      path: App/Info.plist
+      properties:
+        NSAlarmKitUsageDescription: "روزبان یادآورهای شما را سر وقت با زنگ هشدار اعلام می‌کند."
+        NSCameraUsageDescription: "برای گرفتن عکس رسید یا چک."
+        NSPhotoLibraryAddUsageDescription: "برای ذخیرهٔ تصویر در گالری، اگر خودتان بخواهید."
+        UIAppFonts: [Vazirmatn-Light.ttf, Vazirmatn-Regular.ttf, Vazirmatn-Medium.ttf, Vazirmatn-SemiBold.ttf, Vazirmatn-Bold.ttf]
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
